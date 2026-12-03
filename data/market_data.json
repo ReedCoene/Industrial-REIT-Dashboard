@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T21:04:16.457191+00:00",
+  "last_updated": "2026-12-03T21:07:50.731985+00:00",
   "market_date": "December 03, 2026",
   "stocks": {
     "PLD": {
@@ -721,6 +721,17 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
+      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+      "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+      "published": "Thu, 03 Dec 2026 16:02:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/eZ8jYWGiQN_aMSSLk1OlNQNgRi4BT3jcJrqKpyMiiqw/g:nowe:0:20/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU0NjczMzkwLmpwZw==.webp\" /></div></figure><p>The agency alleged the e-commerce company deceptively m\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Supply Chain Dive",
+      "category": "sector",
       "title": "Paper, plastic groups respond to new tariff proposal",
       "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
       "published": "Thu, 03 Dec 2026 09:53:38 -0500",
@@ -732,43 +743,32 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
+      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+      "link": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+      "published": "Thu, 03 Dec 2026 07:34:00 -0500",
+      "summary": "<p>The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Supply Chain Dive",
+      "category": "sector",
+      "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
+      "link": "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/",
+      "published": "Thu, 03 Dec 2026 07:29:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/rUscmGW3iMZUI8dkYYpxlgKj_ptV_vEVeSQ_vl3r7N4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS93YWxtYXJ0X2RlbGl2ZXJ5LmpwZw==.webp\" /></div></figure><p>Online orders will be processed at the former Walgreens store in Methuen before b\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Supply Chain Dive",
+      "category": "sector",
       "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
       "link": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
       "published": "Wed, 02 Dec 2026 10:48:04 -0500",
       "summary": "<p>The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.</p>",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Supply Chain Dive",
-      "category": "sector",
-      "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-      "link": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
-      "published": "Wed, 02 Dec 2026 10:16:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/EPuxsMLB99d-YlTMjFXfGObwpFQYWGf3Vtmp0Nc_-SM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzNzExMTguanBn.webp\" /></div></figure><p>The furniture maker is consolidating 15 facilities into three centralized hub\u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Supply Chain Dive",
-      "category": "sector",
-      "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
-      "link": "https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/",
-      "published": "Wed, 02 Dec 2026 09:48:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/6YMVtOzgPpIKkYEf-YEYAtFQBjFhYfqdtmKJYUP_T9I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTIzMjAwODM1LmpwZw==.webp\" /></div></figure><p>The industry lost 1.24 billion hours in productivity that year, equal to \u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Supply Chain Dive",
-      "category": "sector",
-      "title": "CBP preps new rules for foreign businesses to import goods in 2027",
-      "link": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
-      "published": "Wed, 02 Dec 2026 08:11:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/HrOGSQQNfH7xh0sww5Zoy56erxrWIrKZQPgcjuOmtKw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02ODU0NDk0ODJfMS5qcGc=.webp\" /></div></figure><p>Starting Jan. 5, non-U.S. importers or their brokers must be validated in\u2026",
       "is_signal": false
     },
     {
