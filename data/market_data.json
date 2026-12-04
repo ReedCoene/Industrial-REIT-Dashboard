@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T21:07:50.731985+00:00",
-  "market_date": "December 03, 2026",
+  "last_updated": "2026-12-04T10:44:01.183685+00:00",
+  "market_date": "December 04, 2026",
   "stocks": {
     "PLD": {
       "name": "Prologis",
@@ -8,8 +8,8 @@
       "price": 127.94,
       "prev_close": 127.99,
       "pct_change": -0.04,
-      "market_cap": 124397207552,
-      "dividend_yield": 3.34,
+      "market_cap": 124392349696,
+      "dividend_yield": 3.35,
       "fifty_two_week_high": 153.35,
       "fifty_two_week_low": 122.18,
       "next_earnings": "2027-01-20"
@@ -17,10 +17,10 @@
     "EGP": {
       "name": "EastGroup Properties",
       "ticker": "EGP",
-      "price": 195.83,
+      "price": 195.82,
       "prev_close": 195.82,
-      "pct_change": 0.01,
-      "market_cap": 10530689024,
+      "pct_change": 0.0,
+      "market_cap": 10530151424,
       "dividend_yield": 3.57,
       "fifty_two_week_high": 226.71,
       "fifty_two_week_low": 176.7,
@@ -31,9 +31,9 @@
       "ticker": "FR",
       "price": 55.99,
       "prev_close": 55.13,
-      "pct_change": 1.57,
-      "market_cap": 7672647168,
-      "dividend_yield": 3.63,
+      "pct_change": 1.56,
+      "market_cap": 7671962112,
+      "dividend_yield": 3.57,
       "fifty_two_week_high": 69.88,
       "fifty_two_week_low": 53.0,
       "next_earnings": "2027-02-10"
@@ -43,9 +43,9 @@
       "ticker": "REXR",
       "price": 36.44,
       "prev_close": 36.32,
-      "pct_change": 0.34,
-      "market_cap": 7936306688,
-      "dividend_yield": 4.79,
+      "pct_change": 0.33,
+      "market_cap": 7935217664,
+      "dividend_yield": 4.78,
       "fifty_two_week_high": 41.96,
       "fifty_two_week_low": 32.14,
       "next_earnings": "2027-02-03"
@@ -53,11 +53,11 @@
     "STAG": {
       "name": "STAG Industrial",
       "ticker": "STAG",
-      "price": 36.83,
+      "price": 36.84,
       "prev_close": 36.96,
-      "pct_change": -0.35,
-      "market_cap": 7246837760,
-      "dividend_yield": 4.19,
+      "pct_change": -0.32,
+      "market_cap": 7248805376,
+      "dividend_yield": 4.21,
       "fifty_two_week_high": 42.61,
       "fifty_two_week_low": 35.14,
       "next_earnings": "2027-02-10"
@@ -69,7 +69,7 @@
       "prev_close": 15.68,
       "pct_change": 0.19,
       "market_cap": 4507173376,
-      "dividend_yield": 5.87,
+      "dividend_yield": 5.86,
       "fifty_two_week_high": 16.92,
       "fifty_two_week_low": 10.51,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "TRNO": {
       "name": "Terreno Realty",
       "ticker": "TRNO",
-      "price": 65.19,
+      "price": 65.18,
       "prev_close": 65.03,
-      "pct_change": 0.25,
-      "market_cap": 7154406400,
-      "dividend_yield": 3.51,
+      "pct_change": 0.23,
+      "market_cap": 7153308672,
+      "dividend_yield": 3.5,
       "fifty_two_week_high": 78.94,
       "fifty_two_week_low": 57.95,
       "next_earnings": "2027-02-03"
@@ -91,9 +91,9 @@
       "ticker": "IIPR",
       "price": 46.63,
       "prev_close": 47.41,
-      "pct_change": -1.64,
-      "market_cap": 1285684352,
-      "dividend_yield": 16.03,
+      "pct_change": -1.65,
+      "market_cap": 1285629184,
+      "dividend_yield": 16.3,
       "fifty_two_week_high": 65.38,
       "fifty_two_week_low": 44.853,
       "next_earnings": "2027-02-22"
@@ -105,7 +105,7 @@
       "prev_close": 5.55,
       "pct_change": -0.54,
       "market_cap": 369745216,
-      "dividend_yield": 5.41,
+      "dividend_yield": 5.43,
       "fifty_two_week_high": 9.43,
       "fifty_two_week_low": 5.13,
       "next_earnings": "2027-02-17"
@@ -117,9 +117,9 @@
       "ticker": "FR",
       "price": 55.99,
       "prev_close": 55.13,
-      "pct_change": 1.57,
-      "market_cap": 7672647168,
-      "dividend_yield": 3.63,
+      "pct_change": 1.56,
+      "market_cap": 7671962112,
+      "dividend_yield": 3.57,
       "fifty_two_week_high": 69.88,
       "fifty_two_week_low": 53.0,
       "next_earnings": "2027-02-10"
@@ -129,9 +129,9 @@
       "ticker": "REXR",
       "price": 36.44,
       "prev_close": 36.32,
-      "pct_change": 0.34,
-      "market_cap": 7936306688,
-      "dividend_yield": 4.79,
+      "pct_change": 0.33,
+      "market_cap": 7935217664,
+      "dividend_yield": 4.78,
       "fifty_two_week_high": 41.96,
       "fifty_two_week_low": 32.14,
       "next_earnings": "2027-02-03"
@@ -139,11 +139,11 @@
     {
       "name": "Terreno Realty",
       "ticker": "TRNO",
-      "price": 65.19,
+      "price": 65.18,
       "prev_close": 65.03,
-      "pct_change": 0.25,
-      "market_cap": 7154406400,
-      "dividend_yield": 3.51,
+      "pct_change": 0.23,
+      "market_cap": 7153308672,
+      "dividend_yield": 3.5,
       "fifty_two_week_high": 78.94,
       "fifty_two_week_low": 57.95,
       "next_earnings": "2027-02-03"
@@ -153,11 +153,11 @@
     {
       "name": "STAG Industrial",
       "ticker": "STAG",
-      "price": 36.83,
+      "price": 36.84,
       "prev_close": 36.96,
-      "pct_change": -0.35,
-      "market_cap": 7246837760,
-      "dividend_yield": 4.19,
+      "pct_change": -0.32,
+      "market_cap": 7248805376,
+      "dividend_yield": 4.21,
       "fifty_two_week_high": 42.61,
       "fifty_two_week_low": 35.14,
       "next_earnings": "2027-02-10"
@@ -169,7 +169,7 @@
       "prev_close": 5.55,
       "pct_change": -0.54,
       "market_cap": 369745216,
-      "dividend_yield": 5.41,
+      "dividend_yield": 5.43,
       "fifty_two_week_high": 9.43,
       "fifty_two_week_low": 5.13,
       "next_earnings": "2027-02-17"
@@ -179,15 +179,37 @@
       "ticker": "IIPR",
       "price": 46.63,
       "prev_close": 47.41,
-      "pct_change": -1.64,
-      "market_cap": 1285684352,
-      "dividend_yield": 16.03,
+      "pct_change": -1.65,
+      "market_cap": 1285629184,
+      "dividend_yield": 16.3,
       "fifty_two_week_high": 65.38,
       "fifty_two_week_low": 44.853,
       "next_earnings": "2027-02-22"
     }
   ],
   "news": [
+    {
+      "ticker": "PLD",
+      "company": "Prologis",
+      "source": "PLD",
+      "category": "reit",
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dimensional-fund-advisors-ltd-form-101900221.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 10:19:00 +0000",
+      "summary": "FORM 8.3 PUBLIC OPENING POSITION DISCLOSURE/DEALING DISCLOSURE BYA PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORERule 8.3 of the Takeover Code (the \u201cCode\u201d) 1.KEY INFORMATION (a)Full name of discloser:Dimensional Fund Advisors Ltd. whose parent is Dimensional Fund Advisors LP, a\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": "PLD",
+      "company": "Prologis",
+      "source": "PLD",
+      "category": "reit",
+      "title": "What Does Prologis (PLD) Gain From Its 39% Premium Bid?",
+      "link": "https://finance.yahoo.com/real-estate/articles/does-prologis-pld-gain-39-211555546.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 21:15:55 +0000",
+      "summary": "Prologis (NYSE:PLD) has made a bid for UK based industrial landlord SEGRO at a 39% premium to its recent share price. The proposed acquisition would expand Prologis's logistics footprint across key European distribution hubs if it proceeds. The move signals potential consolidation in global warehous\u2026",
+      "is_signal": true
+    },
     {
       "ticker": "PLD",
       "company": "Prologis",
@@ -204,33 +226,11 @@
       "company": "Prologis",
       "source": "PLD",
       "category": "reit",
-      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dimensional-fund-advisors-ltd-form-121700226.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 12:17:00 +0000",
-      "summary": "FORM 8.3 PUBLIC OPENING POSITION DISCLOSURE/DEALING DISCLOSURE BYA PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORERule 8.3 of the Takeover Code (the \u201cCode\u201d) 1.KEY INFORMATION (a)Full name of discloser:Dimensional Fund Advisors Ltd. whose parent is Dimensional Fund Advisors LP, a\u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": "PLD",
-      "company": "Prologis",
-      "source": "PLD",
-      "category": "reit",
       "title": "Form 8.3",
       "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-114900168.html?.tsrc=rss",
       "published": "Thu, 03 Dec 2026 11:49:00 +0000",
       "summary": "LONDON, December 03, 2026-- FORM 8.3",
       "is_signal": false
-    },
-    {
-      "ticker": "PLD",
-      "company": "Prologis",
-      "source": "PLD",
-      "category": "reit",
-      "title": "Prologis Declares Quarterly Dividend",
-      "link": "https://finance.yahoo.com/real-estate/articles/prologis-declares-quarterly-dividend-224300793.html?.tsrc=rss",
-      "published": "Wed, 02 Dec 2026 22:43:00 +0000",
-      "summary": "The Board of Directors of Prologis, Inc. (NYSE: PLD) declared a regular cash dividend of $1.07 per share of the company's common stock for the quarter ending December 31, 2026. The dividend is payable December 31, 2026, to common stockholders of record at the close of business on December 16, 2026.",
-      "is_signal": true
     },
     {
       "ticker": "EGP",
@@ -776,6 +776,17 @@
       "company": null,
       "source": "DC Velocity",
       "category": "sector",
+      "title": "How to Fix Big and Bulky Handling in Warehouses \u2013 Six Automation Technologies",
+      "link": "https://www.dcvelocity.com/video/dcv-tv-4-viewer-contributed/how-to-fix-big-and-bulky-handling-in-warehouses-six-automation-technologies",
+      "published": "Thu, 03 Dec 2026 20:16:49 +0000",
+      "summary": "<br /><p>Big, bulky, and awkward goods create real challenges for warehouse operations. Traditional roller conveyors are not always designed for these items, and the manual handling of heavy objects substantially increases warehouse worker injury risk.</p><p>In this video from TGW Logistics, Dexter \u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "DC Velocity",
+      "category": "sector",
       "title": "3 Forces shape freight markets as year ends",
       "link": "https://www.dcvelocity.com/editorial/featured/3-forces-shape-freight-markets-as-year-ends",
       "published": "Thu, 03 Dec 2026 19:35:35 +0000",
@@ -814,17 +825,6 @@
       "published": "Wed, 02 Dec 2026 20:35:01 +0000",
       "summary": "<br /><p>Organizations continue investing in automation because labor challenges, cost pressures, and increasing operational complexity aren't going away. What was once a competitive advantage has become a business necessity for maintaining efficiency, scalability, and resilience. Jusuf Buzimkic, CS\u2026",
       "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "DC Velocity",
-      "category": "sector",
-      "title": "Augment raises $100M in series B funding",
-      "link": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
-      "published": "Tue, 01 Dec 2026 18:31:05 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68810252&amp;width=1245&amp;height=700&amp;coordinates=0%2C42%2C0%2C42\" /><br /><br /><h3></h3><br /><p>San Francisco-based AI company Augment has raised $100 million in Series B funding, bringing the start-up\u2019s total funding to $210 mi\u2026",
-      "is_signal": true
     },
     {
       "ticker": null,
@@ -988,7 +988,7 @@
       "title": "Freightos faces shareholder showdown as founder turns up the heat",
       "link": "https://theloadstar.com/freightos-faces-shareholder-showdown-as-founder-turns-up-the-heat/",
       "published": "Thu, 03 Dec 2026 14:00:35 +0000",
-      "summary": "<p>Freightos has reversed its controversial decision on shareholder voting rights, as an increasingly bitter dispute with its founder threatens to overshadow company efforts to reach profitability.\u00a0<br />\nThe freight booking and software specialist has acknowledged that legal and administrative cost\u2026",
+      "summary": "<p>Updated 4.12.26 to include Freightos\u2019 explanation for removing the timeframe from its long-term growth targets.<br />\nFreightos has reversed its controversial decision on shareholder voting rights, as an increasingly bitter dispute with its founder threatens to overshadow company efforts to reach\u2026",
       "is_signal": true
     },
     {
@@ -1016,23 +1016,12 @@
     {
       "ticker": null,
       "company": null,
-      "source": "Biztoc.com",
+      "source": "Wired",
       "category": "broad",
-      "title": "Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off",
-      "link": "https://biztoc.com/x/dda46990d97ba0c1",
-      "published": "2026-12-02T20:41:17Z",
-      "summary": "The S&P 500 index(SNPINDEX:^GSPC) fell 8.6% in the week ending Nov. 20, and plenty of investors certainly felt the urge to sell. Warren Buffett faced something far worse. On Oct. 19, 1987, known as Black Monday, the Dow Jones Industrial Average\n(DJINDICES:^DJ\u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Dwarkesh.com",
-      "category": "broad",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "published": "2026-12-02T20:28:54Z",
-      "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+      "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+      "link": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+      "published": "2026-12-03T10:30:00Z",
+      "summary": "Mike Benz pushed conspiracy theories that helped inspire DOGE to destroy USAID. Then the government hired him. The result? The release of files that have put people at risk all over the world.",
       "is_signal": false
     }
   ],
