@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T07:11:33.312546+00:00",
+  "last_updated": "2026-12-08T07:14:51.793334+00:00",
   "market_date": "December 08, 2026",
   "stocks": {
     "PLD": {
@@ -776,17 +776,6 @@
       "company": null,
       "source": "DC Velocity",
       "category": "sector",
-      "title": "Market for autonomous last-mile delivery equipment to expand, predicts market intelligence firm",
-      "link": "https://www.dcvelocity.com/transportation/market-for-autonomous-last-mile-delivery-equipment-to-expand-predicts-market-intelligence-firm",
-      "published": "Mon, 07 Dec 2026 18:57:28 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.png?id=68856535&amp;width=1200&amp;height=800&amp;coordinates=130%2C0%2C130%2C0\" /><br /><br /><p><a href=\"https://www.idtechex.com/en/research-report/mobile-robots-autonomous-vehicles-and-drones/1180\" rel=\"noopener noreferrer\" target=\"_blank\"\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "DC Velocity",
-      "category": "sector",
       "title": "Transportation and manufacturing groups cheer permitting reform law",
       "link": "https://www.dcvelocity.com/transportation/regulation-government/transportation-and-manufacturing-groups-cheer-permitting-reform-law",
       "published": "Fri, 04 Dec 2026 21:49:10 +0000",
@@ -801,7 +790,7 @@
       "title": "Learning the ABCs of VC",
       "link": "https://www.dcvelocity.com/technology/learning-the-abcs-of-vc",
       "published": "Fri, 04 Dec 2026 16:18:47 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/business-building-blocks.jpg?id=68829764&amp;width=1200&amp;height=800&amp;coordinates=113%2C0%2C113%2C0\" /><br /><br /><h3></h3><br /><p>The logistics and transportation sector has taken great leaps forward in technology over the past decade, with \u2026",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/business-building-blocks.jpg?id=68829764&amp;width=1245&amp;height=700&amp;coordinates=18%2C0%2C19%2C0\" /><br /><br /><h3></h3><br /><p>The logistics and transportation sector has taken great leaps forward in technology over the past decade, with ad\u2026",
       "is_signal": true
     },
     {
@@ -823,7 +812,18 @@
       "title": "3 Forces shape freight markets as year ends",
       "link": "https://www.dcvelocity.com/editorial/featured/3-forces-shape-freight-markets-as-year-ends",
       "published": "Thu, 03 Dec 2026 19:35:35 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68823968&amp;width=1200&amp;height=800&amp;coordinates=45%2C0%2C46%2C0\" /><br /><br /><h3></h3><br /><p>Fuel costs, capacity constraints, and volatile trade conditions continue to shape freight markets as 2026 comes to a close, and thos\u2026",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68823968&amp;width=1245&amp;height=700&amp;coordinates=0%2C3%2C0%2C3\" /><br /><br /><h3></h3><br /><p>Fuel costs, capacity constraints, and volatile trade conditions continue to shape freight markets as 2026 comes to a close, and those \u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "DC Velocity",
+      "category": "sector",
+      "title": "The Label Is the System: Why Your RFID Tag Choice Makes or Breaks Read Rates",
+      "link": "https://www.dcvelocity.com/webcasts/the-label-is-the-system-why-your-rfid-tag-choice-makes-or-breaks-read-rates",
+      "published": "Thu, 03 Dec 2026 17:05:36 +0000",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68823108&amp;width=1245&amp;height=700&amp;coordinates=0%2C22%2C0%2C33\" /><br /><br /><p><strong>Thursday, December 10, 2026<br />2:00 PM EST/ 11:00 AM PST<br /><a href=\"https://event.on24.com/wcc/r/5578699/64C2672B93E31E3CEF22CD7F11F2F\u2026",
       "is_signal": false
     },
     {
