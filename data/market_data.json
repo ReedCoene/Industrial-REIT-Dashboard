@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-11T11:04:25.938230+00:00",
-  "market_date": "December 11, 2026",
+  "last_updated": "2026-12-12T11:18:21.696359+00:00",
+  "market_date": "December 12, 2026",
   "stocks": {
     "PLD": {
       "name": "Prologis",
       "ticker": "PLD",
-      "price": 124.54,
-      "prev_close": 127.3,
-      "pct_change": -2.17,
-      "market_cap": 121086631936,
-      "dividend_yield": 3.44,
+      "price": 125.28,
+      "prev_close": 124.54,
+      "pct_change": 0.59,
+      "market_cap": 121806110720,
+      "dividend_yield": 3.42,
       "fifty_two_week_high": 153.35,
       "fifty_two_week_low": 122.18,
       "next_earnings": "2027-01-21"
@@ -17,11 +17,11 @@
     "EGP": {
       "name": "EastGroup Properties",
       "ticker": "EGP",
-      "price": 192.58,
-      "prev_close": 196.61,
-      "pct_change": -2.05,
-      "market_cap": 10355920896,
-      "dividend_yield": 3.63,
+      "price": 192.53,
+      "prev_close": 192.58,
+      "pct_change": -0.03,
+      "market_cap": 10353231872,
+      "dividend_yield": 3.64,
       "fifty_two_week_high": 226.71,
       "fifty_two_week_low": 176.7,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "FR": {
       "name": "First Industrial Realty Trust",
       "ticker": "FR",
-      "price": 53.65,
-      "prev_close": 54.9,
-      "pct_change": -2.28,
-      "market_cap": 7351326720,
-      "dividend_yield": 3.73,
+      "price": 53.91,
+      "prev_close": 53.65,
+      "pct_change": 0.48,
+      "market_cap": 7386952704,
+      "dividend_yield": 3.71,
       "fifty_two_week_high": 69.88,
       "fifty_two_week_low": 53.0,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "REXR": {
       "name": "Rexford Industrial",
       "ticker": "REXR",
-      "price": 34.8,
-      "prev_close": 36.02,
-      "pct_change": -3.39,
-      "market_cap": 7578089472,
-      "dividend_yield": 5.0,
+      "price": 35.33,
+      "prev_close": 34.8,
+      "pct_change": 1.52,
+      "market_cap": 7693503488,
+      "dividend_yield": 4.93,
       "fifty_two_week_high": 41.96,
       "fifty_two_week_low": 32.14,
       "next_earnings": "2027-02-03"
@@ -53,11 +53,11 @@
     "STAG": {
       "name": "STAG Industrial",
       "ticker": "STAG",
-      "price": 35.9,
-      "prev_close": 36.57,
-      "pct_change": -1.83,
-      "market_cap": 7063846912,
-      "dividend_yield": 4.32,
+      "price": 36.01,
+      "prev_close": 35.9,
+      "pct_change": 0.31,
+      "market_cap": 7085490176,
+      "dividend_yield": 4.3,
       "fifty_two_week_high": 42.61,
       "fifty_two_week_low": 35.14,
       "next_earnings": "2027-02-10"
@@ -65,11 +65,11 @@
     "COLD": {
       "name": "Americold Realty Trust",
       "ticker": "COLD",
-      "price": 15.41,
-      "prev_close": 15.93,
-      "pct_change": -3.26,
-      "market_cap": 4421103616,
-      "dividend_yield": 5.97,
+      "price": 15.59,
+      "prev_close": 15.41,
+      "pct_change": 1.17,
+      "market_cap": 4472745472,
+      "dividend_yield": 5.9,
       "fifty_two_week_high": 16.92,
       "fifty_two_week_low": 10.7,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "TRNO": {
       "name": "Terreno Realty",
       "ticker": "TRNO",
-      "price": 62.57,
-      "prev_close": 63.69,
-      "pct_change": -1.76,
-      "market_cap": 6866868736,
-      "dividend_yield": 3.64,
+      "price": 63.4,
+      "prev_close": 62.57,
+      "pct_change": 1.33,
+      "market_cap": 6957959168,
+      "dividend_yield": 3.6,
       "fifty_two_week_high": 78.94,
       "fifty_two_week_low": 57.95,
       "next_earnings": "2027-02-03"
@@ -89,11 +89,11 @@
     "IIPR": {
       "name": "Innovative Industrial Properties",
       "ticker": "IIPR",
-      "price": 44.98,
-      "prev_close": 45.78,
-      "pct_change": -1.75,
-      "market_cap": 1240137216,
-      "dividend_yield": 16.9,
+      "price": 45.21,
+      "prev_close": 44.98,
+      "pct_change": 0.51,
+      "market_cap": 1246478592,
+      "dividend_yield": 16.81,
       "fifty_two_week_high": 65.38,
       "fifty_two_week_low": 44.545,
       "next_earnings": "2027-02-22"
@@ -101,11 +101,11 @@
     "ILPT": {
       "name": "Industrial Logistics Properties Trust",
       "ticker": "ILPT",
-      "price": 5.36,
-      "prev_close": 5.51,
-      "pct_change": -2.72,
-      "market_cap": 359028000,
-      "dividend_yield": 5.6,
+      "price": 5.45,
+      "prev_close": 5.36,
+      "pct_change": 1.68,
+      "market_cap": 365056416,
+      "dividend_yield": 5.5,
       "fifty_two_week_high": 9.43,
       "fifty_two_week_low": 5.13,
       "next_earnings": "2027-02-17"
@@ -113,77 +113,77 @@
   },
   "top_gainers": [
     {
-      "name": "Innovative Industrial Properties",
-      "ticker": "IIPR",
-      "price": 44.98,
-      "prev_close": 45.78,
-      "pct_change": -1.75,
-      "market_cap": 1240137216,
-      "dividend_yield": 16.9,
-      "fifty_two_week_high": 65.38,
-      "fifty_two_week_low": 44.545,
-      "next_earnings": "2027-02-22"
-    },
-    {
-      "name": "Terreno Realty",
-      "ticker": "TRNO",
-      "price": 62.57,
-      "prev_close": 63.69,
-      "pct_change": -1.76,
-      "market_cap": 6866868736,
-      "dividend_yield": 3.64,
-      "fifty_two_week_high": 78.94,
-      "fifty_two_week_low": 57.95,
-      "next_earnings": "2027-02-03"
-    },
-    {
-      "name": "STAG Industrial",
-      "ticker": "STAG",
-      "price": 35.9,
-      "prev_close": 36.57,
-      "pct_change": -1.83,
-      "market_cap": 7063846912,
-      "dividend_yield": 4.32,
-      "fifty_two_week_high": 42.61,
-      "fifty_two_week_low": 35.14,
-      "next_earnings": "2027-02-10"
-    }
-  ],
-  "top_losers": [
-    {
       "name": "Industrial Logistics Properties Trust",
       "ticker": "ILPT",
-      "price": 5.36,
-      "prev_close": 5.51,
-      "pct_change": -2.72,
-      "market_cap": 359028000,
-      "dividend_yield": 5.6,
+      "price": 5.45,
+      "prev_close": 5.36,
+      "pct_change": 1.68,
+      "market_cap": 365056416,
+      "dividend_yield": 5.5,
       "fifty_two_week_high": 9.43,
       "fifty_two_week_low": 5.13,
       "next_earnings": "2027-02-17"
     },
     {
-      "name": "Americold Realty Trust",
-      "ticker": "COLD",
-      "price": 15.41,
-      "prev_close": 15.93,
-      "pct_change": -3.26,
-      "market_cap": 4421103616,
-      "dividend_yield": 5.97,
-      "fifty_two_week_high": 16.92,
-      "fifty_two_week_low": 10.7,
-      "next_earnings": "2027-02-18"
-    },
-    {
       "name": "Rexford Industrial",
       "ticker": "REXR",
-      "price": 34.8,
-      "prev_close": 36.02,
-      "pct_change": -3.39,
-      "market_cap": 7578089472,
-      "dividend_yield": 5.0,
+      "price": 35.33,
+      "prev_close": 34.8,
+      "pct_change": 1.52,
+      "market_cap": 7693503488,
+      "dividend_yield": 4.93,
       "fifty_two_week_high": 41.96,
       "fifty_two_week_low": 32.14,
+      "next_earnings": "2027-02-03"
+    },
+    {
+      "name": "Terreno Realty",
+      "ticker": "TRNO",
+      "price": 63.4,
+      "prev_close": 62.57,
+      "pct_change": 1.33,
+      "market_cap": 6957959168,
+      "dividend_yield": 3.6,
+      "fifty_two_week_high": 78.94,
+      "fifty_two_week_low": 57.95,
+      "next_earnings": "2027-02-03"
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "First Industrial Realty Trust",
+      "ticker": "FR",
+      "price": 53.91,
+      "prev_close": 53.65,
+      "pct_change": 0.48,
+      "market_cap": 7386952704,
+      "dividend_yield": 3.71,
+      "fifty_two_week_high": 69.88,
+      "fifty_two_week_low": 53.0,
+      "next_earnings": "2027-02-10"
+    },
+    {
+      "name": "STAG Industrial",
+      "ticker": "STAG",
+      "price": 36.01,
+      "prev_close": 35.9,
+      "pct_change": 0.31,
+      "market_cap": 7085490176,
+      "dividend_yield": 4.3,
+      "fifty_two_week_high": 42.61,
+      "fifty_two_week_low": 35.14,
+      "next_earnings": "2027-02-10"
+    },
+    {
+      "name": "EastGroup Properties",
+      "ticker": "EGP",
+      "price": 192.53,
+      "prev_close": 192.58,
+      "pct_change": -0.03,
+      "market_cap": 10353231872,
+      "dividend_yield": 3.64,
+      "fifty_two_week_high": 226.71,
+      "fifty_two_week_low": 176.7,
       "next_earnings": "2027-02-03"
     }
   ],
@@ -193,21 +193,10 @@
       "company": "Prologis",
       "source": "PLD",
       "category": "reit",
-      "title": "Prologis (PLD) Stock Moves -2.17%: What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-stock-moves-2-220002921.html?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 22:00:02 +0000",
-      "summary": "The latest trading day saw Prologis (PLD) settling at $124.54, representing a -2.17% change from its previous close.",
-      "is_signal": false
-    },
-    {
-      "ticker": "PLD",
-      "company": "Prologis",
-      "source": "PLD",
-      "category": "reit",
-      "title": "Prologis Sees Logistics Demand Near Record Highs in 2027",
-      "link": "https://www.credaily.com/briefs/prologis-sees-logistics-demand-near-record-highs-in-2027/?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 17:11:17 +0000",
-      "summary": "Warehouse demand is on track for its third-best year ever in 2027 as robots, data centers and e-commerce drive a new build-to-suit wave.",
+      "title": "Prologis (PLD) Stock May Look Reasonable Following Logistics Demand News",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-stock-may-look-042125106.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 04:21:25 +0000",
+      "summary": "Prologis has seen its share price drift lower in recent years, and that slide has sharpened the question of whether the current US$125.28 level is fully supported by the cash it can generate over time. With a Discounted Cash Flow (DCF) framework available, the focus turns to how the warehouse owner\u2019\u2026",
       "is_signal": true
     },
     {
@@ -216,9 +205,20 @@
       "source": "PLD",
       "category": "reit",
       "title": "Form 8.3 Prologis, Inc",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-prologis-inc-134200748.html?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 13:42:00 +0000",
-      "summary": "LONDON, December 10, 2026-- FORM 8.3",
+      "link": "https://finance.yahoo.com/markets/options/articles/form-8-3-prologis-inc-141700457.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 14:17:00 +0000",
+      "summary": "LONDON, December 11, 2026-- FORM 8.3",
+      "is_signal": false
+    },
+    {
+      "ticker": "PLD",
+      "company": "Prologis",
+      "source": "PLD",
+      "category": "reit",
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dimensional-fund-advisors-ltd-form-131200212.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 13:12:00 +0000",
+      "summary": "FORM 8.3 PUBLIC OPENING POSITION DISCLOSURE/DEALING DISCLOSURE BYA PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORERule 8.3 of the Takeover Code (the \u201cCode\u201d) 1.KEY INFORMATION (a)Full name of discloser:Dimensional Fund Advisors Ltd. whose parent is Dimensional Fund Advisors LP, a\u2026",
       "is_signal": false
     },
     {
@@ -227,9 +227,9 @@
       "source": "PLD",
       "category": "reit",
       "title": "Form 8.3",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-115100860.html?.tsrc=rss",
-      "published": "Thu, 10 Dec 2026 11:51:00 +0000",
-      "summary": "LONDON, December 10, 2026-- FORM 8.3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-112800289.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 11:28:00 +0000",
+      "summary": "LONDON, December 11, 2026-- FORM 8.3",
       "is_signal": false
     },
     {
@@ -457,6 +457,28 @@
       "company": "Americold Realty Trust",
       "source": "COLD",
       "category": "reit",
+      "title": "Americold: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/11/americold-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 19:55:01 +0000",
+      "summary": "Americold is betting on nonfood customers to widen its market beyond frozen food, even as it plans for 2027 demand to look much like 2026.",
+      "is_signal": false
+    },
+    {
+      "ticker": "COLD",
+      "company": "Americold Realty Trust",
+      "source": "COLD",
+      "category": "reit",
+      "title": "Cold Chain Logistics Market Forecast to Grow from $520.96 Billion (2026) to $1.18 Trillion by 2032, Profiling Americold, Lineage, DHL, Maersk, United States Cold Storage & 26 Other Key Players",
+      "link": "https://finance.yahoo.com/markets/articles/cold-chain-logistics-market-forecast-142100877.html?.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 14:21:00 +0000",
+      "summary": "Biologics and specialty medicines, cross-border food trade and e-grocery fulfillment are driving demand for temperature-controlled storage and transport, as AI and real-time monitoring reshape temperature assurance.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Cold Chain Logistics Market - Global Forec\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "COLD",
+      "company": "Americold Realty Trust",
+      "source": "COLD",
+      "category": "reit",
       "title": "A $1,500,000 Portfolio in Verizon, Americold Realty Trust and Eastman Chemical Pays $89,287 a Year in Dividends. Here\u2019s What Happens if One Cuts",
       "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-verizon-americold-realty-trust-and-eastman-chemical-pays-86198-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261210-w5hmr587&.tsrc=rss",
       "published": "Thu, 10 Dec 2026 20:51:09 +0000",
@@ -472,28 +494,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/americold-realty-trust-cold-upgraded-160003399.html?.tsrc=rss",
       "published": "Thu, 10 Dec 2026 16:00:03 +0000",
       "summary": "Americold Realty Trust (COLD) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term.",
-      "is_signal": true
-    },
-    {
-      "ticker": "COLD",
-      "company": "Americold Realty Trust",
-      "source": "COLD",
-      "category": "reit",
-      "title": "Cold Chain Logistics Market Forecast to Grow from $364.00 Billion (2026) to $830.61 Billion by 2036, Profiling Lineage, Americold, United States Cold Storage, NewCold & Other Key Players",
-      "link": "https://finance.yahoo.com/small-business/articles/cold-chain-logistics-market-forecast-153000751.html?.tsrc=rss",
-      "published": "Mon, 07 Dec 2026 15:30:00 +0000",
-      "summary": "Fresh and frozen food demand, online grocery, biologics and cell and gene therapies are driving growth, with pharmaceutical logistics growing fastest and Asia-Pacific the largest and fastest-growing region.Dublin, Dec. 07, 2026 (GLOBE NEWSWIRE) -- \"Cold Chain Logistics Market - Global Forecast (2026\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "COLD",
-      "company": "Americold Realty Trust",
-      "source": "COLD",
-      "category": "reit",
-      "title": "North America Food Cold Chain Logistics Market Forecast to Grow from $38.6 Billion (2025) to $72.9 Billion by 2035, Profiling Americold, Lineage, United States Cold Storage & Other Key Players",
-      "link": "https://finance.yahoo.com/real-estate/articles/north-america-food-cold-chain-152800993.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 15:28:00 +0000",
-      "summary": "Frozen food demand, e-commerce grocery, warehouse automation and food safety compliance are driving growth, with Mexico the fastest-growing country and meat, fish and seafood the fastest-growing application.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"North America Food Cold Chain Logistics Market Siz\u2026",
       "is_signal": true
     },
     {
@@ -721,10 +721,10 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
-      "title": "PepsiCo puts food, beverage supply chain combination on ice",
-      "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
-      "published": "Thu, 10 Dec 2026 16:30:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp\" /></div></figure><p>North America&nbsp;CEO Ram Krishnan said the complexit\u2026",
+      "title": "Gofo restricts heavier package entry amid peak season volume surge",
+      "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+      "published": "Fri, 11 Dec 2026 15:12:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/X73Ueb9eW2HuVeZx9xkJURZu6rwqAQ9a4mdnsd_smkE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAzMjM0NzI2LmpwZw==.webp\" /></div></figure><p>Shippers should &quot;make every effort to route&quot; affected parcels t\u2026",
       "is_signal": true
     },
     {
@@ -732,10 +732,10 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
-      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
-      "link": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
-      "published": "Thu, 10 Dec 2026 13:58:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp\" /></div></figure><p>Companies such as Procter &amp; Gamble and Est&eacute\u2026",
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+      "published": "Fri, 11 Dec 2026 12:30:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/xD7arNclJ4VvPW0QtAnq8vMoCzBvnpb-ZZftIqgqvYc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QOTA2Mjg4NzdfaGlnaFJlc19ibXcteDctaW4tYXNzZW1ibHktYi5qcGc=.webp\" /></div></figure><p>The auto manufacturer allegedly skipped Section 301 d\u2026",
       "is_signal": true
     },
     {
@@ -743,10 +743,10 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
-      "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
-      "link": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
-      "published": "Thu, 10 Dec 2026 10:29:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/NhiANNQndGY5M2GHxgYGqLkfFOkQ0EXUgnZD1B7SVgA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc3Njg5MTU1LmpwZw==.webp\" /></div></figure><p>Robust economic growth and labor market stability gave the central bank l\u2026",
+      "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+      "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+      "published": "Fri, 11 Dec 2026 10:00:00 -0500",
+      "summary": "<p>The company has added hundreds of new markets to the service over the past year alongside a dedicated &ldquo;Grocery&rdquo; tab to its Amazon Shopping app and website.</p>",
       "is_signal": true
     },
     {
@@ -754,10 +754,10 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
-      "title": "Amazon tests robots in Texas that can assist delivery drivers",
-      "link": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
-      "published": "Thu, 10 Dec 2026 10:17:01 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/S4CvOn1ETqbW9w2AxkYiEKQ48bZLKGgdiEHVVLwX1zI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hbWF6b25yb2JvdC5qcGc=.webp\" /></div></figure><p>The technology remains in an early development phase, the company cautioned, but added th\u2026",
+      "title": "Lands\u2019 End fulfillment costs rise in thick of WMS rollout",
+      "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+      "published": "Fri, 11 Dec 2026 07:06:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp\" /></div></figure><p>The apparel brand faced a shipment backlog a\u2026",
       "is_signal": false
     },
     {
@@ -765,11 +765,33 @@
       "company": null,
       "source": "Supply Chain Dive",
       "category": "sector",
-      "title": "Victoria\u2019s Secret freight costs rise as some logistics go in-house",
-      "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
-      "published": "Thu, 10 Dec 2026 07:16:00 -0500",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp\" /></div></figure><p>The retailer was forced to handle freight for stores after the end of a s\u2026",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+      "published": "Thu, 10 Dec 2026 16:30:00 -0500",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp\" /></div></figure><p>North America CEO Ram Krishnan said the complexity and\u2026",
       "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "DC Velocity",
+      "category": "sector",
+      "title": "Report: Disruption drives demand for visibility",
+      "link": "https://www.dcvelocity.com/editorial/featured/report-disruption-drives-demand-for-visibility",
+      "published": "Fri, 11 Dec 2026 20:37:31 +0000",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68911139&amp;width=1245&amp;height=700&amp;coordinates=0%2C66%2C0%2C67\" /><br /><br /><h3></h3><br /><p>Real-time visibility is the top priority for freight businesses looking to adopt artificial intelligence (AI), but many lack the sys\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "DC Velocity",
+      "category": "sector",
+      "title": "RobCo survey finds automation is becoming the business default",
+      "link": "https://www.dcvelocity.com/material-handling/robotics/robco-survey-finds-automation-is-becoming-the-business-default",
+      "published": "Fri, 11 Dec 2026 16:01:37 +0000",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/an-image-possibly-created-by-ai-of-a-car-assembly-line-with-robotic-arms-the-arms-are-a-cheerful-mustard-yellow-color.jpg?id=68908232&amp;width=1245&amp;height=700&amp;coordinates=0%2C0%2C0%2C1\" /><br /><br /><p>A survey of 400 automation decision-m\u2026",
+      "is_signal": false
     },
     {
       "ticker": null,
@@ -802,28 +824,6 @@
       "link": "https://www.dcvelocity.com/industry-press-room/jac-forklift-usa-appoints-industry-veteran-loren-swakow-as-president-of-dealer-business-development",
       "published": "Thu, 10 Dec 2026 18:38:51 +0000",
       "summary": "<img src=\"https://www.dcvelocity.com/media-library/loren-swakow.jpg?id=68900040&amp;width=1245&amp;height=700&amp;coordinates=0%2C50%2C0%2C50\" /><br /><br /><p><strong>Carlstadt, New Jersey \u2013 November 17, 2026:</strong> JAC Forklift USA is pleased to announce the appointment of Loren Swakow as Presi\u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "DC Velocity",
-      "category": "sector",
-      "title": "Heat waves could cost facilities $305B in 2027",
-      "link": "https://www.dcvelocity.com/editorial/featured/heat-waves-could-cost-facilities-305b-in-2027",
-      "published": "Thu, 10 Dec 2026 17:30:12 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/image.jpg?id=68899589&amp;width=1245&amp;height=700&amp;coordinates=2%2C0%2C3%2C0\" /><br /><br /><h3></h3><br /><p>Heat waves could cost facilities around the world $305 billion in lost revenue next year, even with air conditioning, insulation, and \u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "DC Velocity",
-      "category": "sector",
-      "title": "FMCSA proposes new rule to strengthen broker recordkeeping requirements",
-      "link": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
-      "published": "Wed, 09 Dec 2026 21:18:58 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/fmsca-logo-saying-making-american-roads-safe-again-delivered-by-president-trump-and-secretary-duffy.png?id=68887976&amp;width=1245&amp;height=700&amp;coordinates=290%2C0%2C290%2C0\" /><br /><br /><p>The U.S. Department of Transportation\u2019s Federal Mot\u2026",
       "is_signal": false
     },
     {
@@ -941,10 +941,10 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
-      "title": "NYK Line top brass \u2018not bracing for a slump\u2019 \u2013 industry discipline rules",
-      "link": "https://theloadstar.com/nyk-line-top-brass-not-bracing-for-a-slump-industry-discipline-rules/",
-      "published": "Fri, 11 Dec 2026 09:48:44 +0000",
-      "summary": "<p>NYK\u2019s windfall year is largely banked, and so the debate now is how much of it carries into 2027, and how the Japanese group spends it.<br />\nLook<br />\nAs you know if you read my previous coverage last month, Nippon Yusen (NYK or NYK Line) \u2013 one of Japan\u2019s three leading shipping groups \u2013 has rai\u2026",
+      "title": "\u2018Peak season that just won\u2019t stop\u2019 piles pressure on US intermodal system",
+      "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+      "published": "Fri, 11 Dec 2026 15:00:04 +0000",
+      "summary": "<p>Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs.<br />\nThe port complex of Los Angeles and Long Beach, which accounts for over 40% o\u2026",
       "is_signal": true
     },
     {
@@ -952,10 +952,10 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
-      "title": "Alison Cusack: Clean-up in aisle cyber \u2013 what the Woolworths hack means for freight contracts",
-      "link": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/",
-      "published": "Fri, 11 Dec 2026 08:04:02 +0000",
-      "summary": "<p>The Shipping Lawyer&#8216;s Alison Cusack writes:\u00a0<br />\n(Reposted article \u2013 first posted via DCN &#8211; Daily Cargo News&#8230; here)<br />\nA CYBER incident at Woolworths\u00a0has mostly been reported as a consumer data story: a customer database holding the personal details of 14 million Australian\u2026",
+      "title": "Spot rates diverge, but costs set to rise during \u2018pre-peak season ramp-up\u2019",
+      "link": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+      "published": "Fri, 11 Dec 2026 12:49:54 +0000",
+      "summary": "<p>Container spot rates on the main east-west trades travelled in opposite directions this week, with Asia-Europe trades continuing the gains from last week, and Transpacific prices edging downwards.<br />\nThis week\u2019s World Container Index (WCI) by Drewry recorded rates on its Shanghai-Rotterdam cor\u2026",
       "is_signal": false
     },
     {
@@ -963,10 +963,10 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
-      "title": "Bloomberg: It\u2019s never mattered more that gold can\u2019t be hacked",
-      "link": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
-      "published": "Thu, 10 Dec 2026 19:16:35 +0000",
-      "summary": "<p>Bloomberg&#8216;s Simon White writes:<br />\nDemand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, bonds and crypto currenci\u2026",
+      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+      "link": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+      "published": "Fri, 11 Dec 2026 12:38:03 +0000",
+      "summary": "<p>All three of the world\u2019s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity.<br />\nThrough CMA Terminals, APM Terminals, and Terminal Investment (TiL) r\u2026",
       "is_signal": true
     },
     {
@@ -974,10 +974,10 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
-      "title": "CMA CGM wins 25-year concession to operate Brazil\u2019s Fortaleza port",
-      "link": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
-      "published": "Thu, 10 Dec 2026 15:01:53 +0000",
-      "summary": "<p>CMA CGM is set to expand its Brazilian port network after its port operating subsidiary CMA Terminals yesterday won the first terminal auction in the country for almost a decade.<br />\nThe French operator lodged a R171m ($30m) bid to lease the MUC04 terminal in Brazil\u2019s northern port of Fortaleza\u2026",
+      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
+      "link": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/",
+      "published": "Fri, 11 Dec 2026 11:54:18 +0000",
+      "summary": "<p>Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend\u2019s cyber-attack on Transnet\u2019s Navis N4 operating system \u2013 just as a heatwave grips the city with temperatures exceeding 40\u00b0C.<br />\nTransnet Port Terminals (TPT) has confirme\u2026",
       "is_signal": true
     },
     {
@@ -985,10 +985,21 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
-      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "link": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/",
-      "published": "Thu, 10 Dec 2026 12:19:05 +0000",
-      "summary": "<p>\u201c100% growth for an AI company is not fast enough to get investors\u2019 attention.\u201d\u00a0<br />\nJett McCandless has a case in point. The co-founder &#38; CEO of project44 &#38; LSP44 says one logistics AI start-up he backed was growing 100% year on year, yet can\u2019t get a term sheet and could run out of cas\u2026",
+      "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
+      "link": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/",
+      "published": "Fri, 11 Dec 2026 11:43:11 +0000",
+      "summary": "<p>General cargo shippers hoping to benefit from the collapse in Chinese ecommerce volumes into Europe have been disappointed, with airfreight rates rising 30% between September and November as airlines redeployed capacity.<br />\nBut the trade could be facing a significant correction next year, with\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Soldiersystems.net",
+      "category": "broad",
+      "title": "Lumenier Opens New 31,000-Square-Foot Manufacturing Facility in Palmetto, Florida",
+      "link": "https://soldiersystems.net/2026/12/10/lumenier-opens-new-31000-square-foot-manufacturing-facility-in-palmetto-florida/",
+      "published": "2026-12-10T17:00:00Z",
+      "summary": "PALMETTO, FL \u2014 November 18, 2026 \u2014 Lumenier officially opened its new 31,000-square-foot facility in Palmetto, Florida, marking a significant milestone in the company\u2019s continued growth, investment in domestic manufacturing, and expansion of its unmanned airc\u2026",
       "is_signal": true
     },
     {
@@ -1022,17 +1033,6 @@
       "link": "http://wwd.com/sourcing-journal/logistics/last-mile-deliery-is-hiring-freight-is-not-couriers-bls-jobs-report-october-1239411237/",
       "published": "2026-11-11T18:35:03Z",
       "summary": "Couriers drove 59 percent of transportation's year-over-year job gain in October, BLS data says, while trucking and warehousing stayed flat ahead of peak season.",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Pypi.org",
-      "category": "broad",
-      "title": "ai-box-lib 2.4.0",
-      "link": "https://pypi.org/project/ai-box-lib/2.4.0/",
-      "published": "2026-12-10T10:49:19Z",
-      "summary": "Python library for NXP Edge AI Industrial Platform",
       "is_signal": false
     }
   ],
