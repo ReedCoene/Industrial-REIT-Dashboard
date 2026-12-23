@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:32:22.946993+00:00",
+  "last_updated": "2026-12-23T01:38:26.093527+00:00",
   "market_date": "December 23, 2026",
   "stocks": {
     "PLD": {
@@ -585,50 +585,6 @@
       "is_signal": true
     },
     {
-      "ticker": "PLYM",
-      "company": "Plymouth Industrial REIT",
-      "source": "PLYM",
-      "category": "reit",
-      "title": "Makarora Completes Acquisition of Plymouth Industrial REIT for $2.1 Billion",
-      "link": "https://finance.yahoo.com/news/makarora-completes-acquisition-plymouth-industrial-203300966.html?.tsrc=rss",
-      "published": "Tue, 27 Jan 2026 20:33:00 +0000",
-      "summary": "NEW YORK, Jan. 27, 2026 (GLOBE NEWSWIRE) -- Makarora Management LP (\u201cMakarora\u201d) today announced that, together with Ares Alternative Credit funds (\u201cAres\u201d), it has completed the previously announced acquisition of Plymouth Industrial REIT, Inc. (\u201cPlymouth\u201d) in an all-cash transaction valued at approx\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "PLYM",
-      "company": "Plymouth Industrial REIT",
-      "source": "PLYM",
-      "category": "reit",
-      "title": "Plymouth Industrial Announces Acquisition Approval by Stockholders",
-      "link": "https://finance.yahoo.com/news/plymouth-industrial-announces-acquisition-approval-142000094.html?.tsrc=rss",
-      "published": "Mon, 26 Jan 2026 14:20:00 +0000",
-      "summary": "PLYM stockholders approve a $2.1B all-cash buyout by Makarora and Ares, paving the way for a Jan. 27 close and taking the REIT private.",
-      "is_signal": true
-    },
-    {
-      "ticker": "PLYM",
-      "company": "Plymouth Industrial REIT",
-      "source": "PLYM",
-      "category": "reit",
-      "title": "Plymouth Industrial REIT Stockholders Approve Acquisition by Makarora",
-      "link": "https://finance.yahoo.com/news/plymouth-industrial-reit-stockholders-approve-214000244.html?.tsrc=rss",
-      "published": "Thu, 22 Jan 2026 21:40:00 +0000",
-      "summary": "BOSTON, Jan. 22, 2026 (GLOBE NEWSWIRE) -- Plymouth Industrial REIT, Inc. (NYSE: PLYM) (the \u201cCompany\u201d or \u201cPlymouth\u201d) today announced that, at the concluded special meeting of stockholders held earlier today, its stockholders approved the all-cash acquisition of the Company by entities affiliated with\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "PLYM",
-      "company": "Plymouth Industrial REIT",
-      "source": "PLYM",
-      "category": "reit",
-      "title": "Plymouth Industrial REIT Announces Tax Treatment of 2025 Dividends",
-      "link": "https://finance.yahoo.com/news/plymouth-industrial-reit-announces-tax-211600913.html?.tsrc=rss",
-      "published": "Tue, 20 Jan 2026 21:16:00 +0000",
-      "summary": "BOSTON, Jan. 20, 2026 (GLOBE NEWSWIRE) -- Plymouth Industrial REIT, Inc. (NYSE: PLYM) announced the tax treatment of its 2025 dividends to common stockholders. The following table summarizes Plymouth Industrial REIT\u2019s dividends to stockholders of Common Stock CUSIP #729640102 traded on the NYSE unde\u2026",
-      "is_signal": true
-    },
-    {
       "ticker": "ILPT",
       "company": "Industrial Logistics Properties Trust",
       "source": "ILPT",
@@ -670,50 +626,6 @@
       "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-industrial-logistics-properties-trust-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "published": "Thu, 29 Oct 2026 12:30:00 +0000",
       "summary": "Moby summary of Industrial Logistics Properties Trust's Q3 2026 earnings call",
-      "is_signal": true
-    },
-    {
-      "ticker": "MDV",
-      "company": "Modiv Industrial",
-      "source": "MDV",
-      "category": "reit",
-      "title": "Global Net Lease Completes Acquisition of Modiv Industrial",
-      "link": "https://finance.yahoo.com/real-estate/articles/global-net-lease-completes-acquisition-100000993.html?.tsrc=rss",
-      "published": "Thu, 13 Aug 2026 10:00:00 +0000",
-      "summary": "Adds a $535 Million Primarily Industrial Portfolio at Attractive Pricing of Approximately 7.6% Cash Cap Rate and 8.7% GAAP Cap RateExpected to be Immediately 4% Accretive to AFFO Per Share in Leverage-Neutral TransactionAdvances Portfolio Transformation with Increased Industrial Exposure and Longer \u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "MDV",
-      "company": "Modiv Industrial",
-      "source": "MDV",
-      "category": "reit",
-      "title": "Modiv Industrial Stockholders Approve Merger With GNL Motion Merger Sub",
-      "link": "https://www.marketbeat.com/instant-alerts/modiv-industrial-stockholders-approve-merger-with-gnl-motion-merger-sub-2026-08-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Tue, 11 Aug 2026 10:02:44 +0000",
-      "summary": "Stockholders of Modiv Industrial (NYSE:MDV) approved the company\u2019s proposed merger with GNL Motion Merger Sub, LLC, along with related merger compensation and adjournment proposals, at a special meeting of stockholders. Chief Executive Officer and President Aaron Halfacre chaired the virtual meetin",
-      "is_signal": true
-    },
-    {
-      "ticker": "MDV",
-      "company": "Modiv Industrial",
-      "source": "MDV",
-      "category": "reit",
-      "title": "Modiv Industrial Stockholders Approve Merger with Global Net Lease",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/modiv-industrial-stockholders-approve-merger-225200279.html?.tsrc=rss",
-      "published": "Mon, 10 Aug 2026 22:52:00 +0000",
-      "summary": "DENVER, August 10, 2026--Modiv Industrial, Inc. (\"Modiv Industrial,\" \"Modiv\" or the \"Company\") (NYSE:MDV) announced today that Modiv's common stockholders have approved the previously announced acquisition of Modiv Industrial by Global Net Lease, Inc. (NYSE:GNL) (the \"Transaction\") at the special me\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "MDV",
-      "company": "Modiv Industrial",
-      "source": "MDV",
-      "category": "reit",
-      "title": "Global Net Lease Buys Modiv In $535 Million All-Stock Deal",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/global-net-lease-buys-modiv-175830032.html?.tsrc=rss",
-      "published": "Mon, 04 May 2026 17:58:30 +0000",
-      "summary": "Modiv shareholders will receive a 17% premium, with the deal expected to close in the third quarter of 2026.",
       "is_signal": true
     },
     {
