@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T01:30:42.880869+00:00",
+  "last_updated": "2026-12-25T01:38:37.293927+00:00",
   "market_date": "December 25, 2026",
   "stocks": {
     "PLD": {
@@ -710,10 +710,10 @@
       "company": "Modiv Industrial",
       "source": "MDV",
       "category": "reit",
-      "title": "Global Net Lease Lands Modiv In $535 Million Buyout, Bets Big On Industrial Boom",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/global-net-lease-lands-modiv-134608877.html?.tsrc=rss",
-      "published": "Mon, 04 May 2026 13:46:08 +0000",
-      "summary": "Global Net Lease, Inc. shares fell while Modiv Industrial, Inc. surged in premarket trading Monday after the companies announced a $535 million all-stock merger aimed at expanding GNL's industrial real estate portfolio. Global Net Lease dropped 4.30% to $9.11, while Modiv climbed 7.58% to $17.30. Ac\u2026",
+      "title": "Global Net Lease Buys Modiv In $535 Million All-Stock Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/global-net-lease-buys-modiv-175830032.html?.tsrc=rss",
+      "published": "Mon, 04 May 2026 17:58:30 +0000",
+      "summary": "Modiv shareholders will receive a 17% premium, with the deal expected to close in the third quarter of 2026.",
       "is_signal": true
     },
     {
@@ -776,21 +776,10 @@
       "company": null,
       "source": "DC Velocity",
       "category": "sector",
-      "title": "Truckload profit margins fell 24% from 2023 to 2025",
-      "link": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
-      "published": "Wed, 23 Dec 2026 16:48:10 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/photo-of-trucks-on-highway.png?id=68990844&amp;width=1245&amp;height=700&amp;coordinates=0%2C356%2C0%2C357\" /><br /><br /><h3></h3><br /><p>Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring \u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "DC Velocity",
-      "category": "sector",
       "title": "Container rates could fall 25% in 2027",
       "link": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027",
-      "published": "Wed, 23 Dec 2026 16:43:18 +0000",
-      "summary": "<img src=\"https://www.dcvelocity.com/media-library/chart-of-port-congestion.png?id=68990813&amp;width=1440&amp;height=934&amp;coordinates=0%2C8%2C0%2C0\" /><br /><br /><h3></h3><br /><p>Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arriva\u2026",
+      "published": "Wed, 23 Dec 2026 16:45:23 +0000",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/chart-of-port-congestion.png?id=68990813&amp;width=1245&amp;height=700&amp;coordinates=0%2C66%2C0%2C66\" /><br /><br /><h3></h3><br /><p>Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arri\u2026",
       "is_signal": false
     },
     {
@@ -825,6 +814,17 @@
       "published": "Mon, 21 Dec 2026 21:39:50 +0000",
       "summary": "<img src=\"https://www.dcvelocity.com/media-library/diagram-of-supply-chain-partners.png?id=68976636&amp;width=858&amp;height=847&amp;coordinates=0%2C7%2C0%2C0\" /><br /><br /><h3></h3><br /><p>As supply chain risk is increasingly external in origin, success depends on making a strategic shift from wo\u2026",
       "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "DC Velocity",
+      "category": "sector",
+      "title": "Colliers: U.S. commercial real estate market improves, but AI is a wild card",
+      "link": "https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card",
+      "published": "Mon, 21 Dec 2026 21:39:09 +0000",
+      "summary": "<img src=\"https://www.dcvelocity.com/media-library/internal-photo-of-a-factory.png?id=68976633&amp;width=1245&amp;height=700&amp;coordinates=0%2C91%2C0%2C92\" /><br /><br /><h3></h3><br /><p>The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical tu\u2026",
+      "is_signal": false
     },
     {
       "ticker": null,
@@ -1045,6 +1045,17 @@
       "published": "2026-12-04T21:04:19Z",
       "summary": "From artificial intelligence and cloud computing to supply chain resilience and data sovereignty, Canadian businesses are rethinking enterprise resource planning systems to improve productivity, strengthen competitiveness and modernise their operations.\nThe p\u2026",
       "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Biztoc.com",
+      "category": "broad",
+      "title": "GPRO, ANT, CRWV, CRML, AVGO: 5 Trending Stocks Today",
+      "link": "https://biztoc.com/x/5b7037146005c5a7",
+      "published": "2026-12-24T01:36:47Z",
+      "summary": "The Dow Jones Industrial Average rose 0.65% to 50,106.46, while the S&P 500 gained 0.82% to 7,378.44",
+      "is_signal": false
     },
     {
       "ticker": null,
