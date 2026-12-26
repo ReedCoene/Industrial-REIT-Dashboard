@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-25T01:38:37.293927+00:00",
-  "market_date": "December 25, 2026",
+  "last_updated": "2026-12-26T01:27:51.034407+00:00",
+  "market_date": "December 26, 2026",
   "stocks": {
     "PLD": {
       "name": "Prologis",
       "ticker": "PLD",
-      "price": 131.7,
-      "prev_close": 129.81,
-      "pct_change": 1.46,
+      "price": 133.04,
+      "prev_close": 131.7,
+      "pct_change": 1.02,
       "market_cap": 129350926336,
-      "dividend_yield": 3.32,
+      "dividend_yield": 3.22,
       "fifty_two_week_high": 153.35,
       "fifty_two_week_low": 122.18,
       "next_earnings": "2027-01-21"
@@ -17,11 +17,11 @@
     "EGP": {
       "name": "EastGroup Properties",
       "ticker": "EGP",
-      "price": 201.69,
-      "prev_close": 198.37,
-      "pct_change": 1.67,
+      "price": 203.19,
+      "prev_close": 201.69,
+      "pct_change": 0.74,
       "market_cap": 10926470144,
-      "dividend_yield": 3.56,
+      "dividend_yield": 3.45,
       "fifty_two_week_high": 226.71,
       "fifty_two_week_low": 176.7,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "FR": {
       "name": "First Industrial Realty Trust",
       "ticker": "FR",
-      "price": 57.16,
-      "prev_close": 56.05,
-      "pct_change": 1.98,
+      "price": 57.65,
+      "prev_close": 57.16,
+      "pct_change": 0.86,
       "market_cap": 7899421696,
-      "dividend_yield": 3.6,
+      "dividend_yield": 3.47,
       "fifty_two_week_high": 69.88,
       "fifty_two_week_low": 53.0,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "REXR": {
       "name": "Rexford Industrial",
       "ticker": "REXR",
-      "price": 37.13,
-      "prev_close": 36.19,
-      "pct_change": 2.6,
+      "price": 37.53,
+      "prev_close": 37.13,
+      "pct_change": 1.08,
       "market_cap": 8172577792,
-      "dividend_yield": 4.89,
+      "dividend_yield": 4.64,
       "fifty_two_week_high": 41.6,
       "fifty_two_week_low": 32.14,
       "next_earnings": "2027-02-03"
@@ -53,11 +53,11 @@
     "STAG": {
       "name": "STAG Industrial",
       "ticker": "STAG",
-      "price": 37.64,
-      "prev_close": 36.94,
-      "pct_change": 1.89,
+      "price": 37.91,
+      "prev_close": 37.64,
+      "pct_change": 0.72,
       "market_cap": 7459343360,
-      "dividend_yield": 4.24,
+      "dividend_yield": 4.09,
       "fifty_two_week_high": 42.61,
       "fifty_two_week_low": 35.14,
       "next_earnings": "2027-02-10"
@@ -65,11 +65,11 @@
     "COLD": {
       "name": "Americold Realty Trust",
       "ticker": "COLD",
-      "price": 15.8,
-      "prev_close": 14.89,
-      "pct_change": 6.11,
+      "price": 15.87,
+      "prev_close": 15.8,
+      "pct_change": 0.44,
       "market_cap": 4553077248,
-      "dividend_yield": 6.2,
+      "dividend_yield": 5.8,
       "fifty_two_week_high": 16.92,
       "fifty_two_week_low": 10.7,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "TRNO": {
       "name": "Terreno Realty",
       "ticker": "TRNO",
-      "price": 65.06,
-      "prev_close": 64.21,
-      "pct_change": 1.32,
+      "price": 65.46,
+      "prev_close": 65.06,
+      "pct_change": 0.61,
       "market_cap": 7184037376,
-      "dividend_yield": 3.6,
+      "dividend_yield": 3.48,
       "fifty_two_week_high": 78.94,
       "fifty_two_week_low": 57.95,
       "next_earnings": "2027-02-03"
@@ -89,11 +89,11 @@
     "IIPR": {
       "name": "Innovative Industrial Properties",
       "ticker": "IIPR",
-      "price": 44.47,
-      "prev_close": 44.93,
-      "pct_change": -1.02,
+      "price": 44.92,
+      "prev_close": 44.47,
+      "pct_change": 1.01,
       "market_cap": 1238482944,
-      "dividend_yield": 17.29,
+      "dividend_yield": 16.92,
       "fifty_two_week_high": 65.38,
       "fifty_two_week_low": 42.45,
       "next_earnings": "2027-02-22"
@@ -101,11 +101,11 @@
     "ILPT": {
       "name": "Industrial Logistics Properties Trust",
       "ticker": "ILPT",
-      "price": 6.18,
-      "prev_close": 6.17,
-      "pct_change": 0.16,
+      "price": 6.22,
+      "prev_close": 6.18,
+      "pct_change": 0.65,
       "market_cap": 416633216,
-      "dividend_yield": 4.74,
+      "dividend_yield": 4.82,
       "fifty_two_week_high": 9.43,
       "fifty_two_week_low": 5.13,
       "next_earnings": "2027-02-17"
@@ -113,81 +113,92 @@
   },
   "top_gainers": [
     {
-      "name": "Americold Realty Trust",
-      "ticker": "COLD",
-      "price": 15.8,
-      "prev_close": 14.89,
-      "pct_change": 6.11,
-      "market_cap": 4553077248,
-      "dividend_yield": 6.2,
-      "fifty_two_week_high": 16.92,
-      "fifty_two_week_low": 10.7,
-      "next_earnings": "2027-02-18"
-    },
-    {
       "name": "Rexford Industrial",
       "ticker": "REXR",
-      "price": 37.13,
-      "prev_close": 36.19,
-      "pct_change": 2.6,
+      "price": 37.53,
+      "prev_close": 37.13,
+      "pct_change": 1.08,
       "market_cap": 8172577792,
-      "dividend_yield": 4.89,
+      "dividend_yield": 4.64,
       "fifty_two_week_high": 41.6,
       "fifty_two_week_low": 32.14,
       "next_earnings": "2027-02-03"
     },
     {
-      "name": "First Industrial Realty Trust",
-      "ticker": "FR",
-      "price": 57.16,
-      "prev_close": 56.05,
-      "pct_change": 1.98,
-      "market_cap": 7899421696,
-      "dividend_yield": 3.6,
-      "fifty_two_week_high": 69.88,
-      "fifty_two_week_low": 53.0,
-      "next_earnings": "2027-02-10"
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "Terreno Realty",
-      "ticker": "TRNO",
-      "price": 65.06,
-      "prev_close": 64.21,
-      "pct_change": 1.32,
-      "market_cap": 7184037376,
-      "dividend_yield": 3.6,
-      "fifty_two_week_high": 78.94,
-      "fifty_two_week_low": 57.95,
-      "next_earnings": "2027-02-03"
-    },
-    {
-      "name": "Industrial Logistics Properties Trust",
-      "ticker": "ILPT",
-      "price": 6.18,
-      "prev_close": 6.17,
-      "pct_change": 0.16,
-      "market_cap": 416633216,
-      "dividend_yield": 4.74,
-      "fifty_two_week_high": 9.43,
-      "fifty_two_week_low": 5.13,
-      "next_earnings": "2027-02-17"
+      "name": "Prologis",
+      "ticker": "PLD",
+      "price": 133.04,
+      "prev_close": 131.7,
+      "pct_change": 1.02,
+      "market_cap": 129350926336,
+      "dividend_yield": 3.22,
+      "fifty_two_week_high": 153.35,
+      "fifty_two_week_low": 122.18,
+      "next_earnings": "2027-01-21"
     },
     {
       "name": "Innovative Industrial Properties",
       "ticker": "IIPR",
-      "price": 44.47,
-      "prev_close": 44.93,
-      "pct_change": -1.02,
+      "price": 44.92,
+      "prev_close": 44.47,
+      "pct_change": 1.01,
       "market_cap": 1238482944,
-      "dividend_yield": 17.29,
+      "dividend_yield": 16.92,
       "fifty_two_week_high": 65.38,
       "fifty_two_week_low": 42.45,
       "next_earnings": "2027-02-22"
     }
   ],
+  "top_losers": [
+    {
+      "name": "Industrial Logistics Properties Trust",
+      "ticker": "ILPT",
+      "price": 6.22,
+      "prev_close": 6.18,
+      "pct_change": 0.65,
+      "market_cap": 416633216,
+      "dividend_yield": 4.82,
+      "fifty_two_week_high": 9.43,
+      "fifty_two_week_low": 5.13,
+      "next_earnings": "2027-02-17"
+    },
+    {
+      "name": "Terreno Realty",
+      "ticker": "TRNO",
+      "price": 65.46,
+      "prev_close": 65.06,
+      "pct_change": 0.61,
+      "market_cap": 7184037376,
+      "dividend_yield": 3.48,
+      "fifty_two_week_high": 78.94,
+      "fifty_two_week_low": 57.95,
+      "next_earnings": "2027-02-03"
+    },
+    {
+      "name": "Americold Realty Trust",
+      "ticker": "COLD",
+      "price": 15.87,
+      "prev_close": 15.8,
+      "pct_change": 0.44,
+      "market_cap": 4553077248,
+      "dividend_yield": 5.8,
+      "fifty_two_week_high": 16.92,
+      "fifty_two_week_low": 10.7,
+      "next_earnings": "2027-02-18"
+    }
+  ],
   "news": [
+    {
+      "ticker": "PLD",
+      "company": "Prologis",
+      "source": "PLD",
+      "category": "reit",
+      "title": "How Many Shares of Prologis, Rexford Industrial Realty or Public Storage Pay $1,000 a Month in Dividends?",
+      "link": "https://www.tikr.com/blog/how-many-shares-of-prologis-rexford-industrial-realty-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-2q48m5ww&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 23:02:34 +0000",
+      "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 2,804 shares of Prologis (about $373,000), about 6,897 shares of Rexford Industrial Realty (about $258,800) or 1,000 shares of Public Storage (about $327,200). Rexford\u2019s 4.",
+      "is_signal": true
+    },
     {
       "ticker": "PLD",
       "company": "Prologis",
@@ -220,17 +231,6 @@
       "published": "Thu, 24 Dec 2026 11:32:00 +0000",
       "summary": "LONDON, December 24, 2026-- FORM 8.3",
       "is_signal": false
-    },
-    {
-      "ticker": "PLD",
-      "company": "Prologis",
-      "source": "PLD",
-      "category": "reit",
-      "title": "Tower and Industrial REITs That Lagged in 2026: Are the Dividends Still Safe?",
-      "link": "https://247wallst.com/investing/2026/12/23/tower-and-industrial-reits-that-lagged-in-2026-are-the-dividends-still-safe/?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 18:00:50 +0000",
-      "summary": "A cell tower landlord and two warehouse giants watched the market leave them behind this year, yet their cash flow kept climbing. One of them even changed how often it pays you. Which payout has the most room to spare?",
-      "is_signal": true
     },
     {
       "ticker": "EGP",
@@ -325,6 +325,17 @@
       "company": "Rexford Industrial",
       "source": "REXR",
       "category": "reit",
+      "title": "How Many Shares of Prologis, Rexford Industrial Realty or Public Storage Pay $1,000 a Month in Dividends?",
+      "link": "https://www.tikr.com/blog/how-many-shares-of-prologis-rexford-industrial-realty-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-2q48m5ww&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 23:02:34 +0000",
+      "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about 2,804 shares of Prologis (about $373,000), about 6,897 shares of Rexford Industrial Realty (about $258,800) or 1,000 shares of Public Storage (about $327,200). Rexford\u2019s 4.",
+      "is_signal": true
+    },
+    {
+      "ticker": "REXR",
+      "company": "Rexford Industrial",
+      "source": "REXR",
+      "category": "reit",
       "title": "How Many Shares of Rexford Industrial Realty, Prologis or Public Storage Pay $1,000 a Month in Dividends?",
       "link": "https://www.tikr.com/blog/how-many-shares-of-rexford-industrial-realty-prologis-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261219-3j7m39q4&.tsrc=rss",
       "published": "Sat, 19 Dec 2026 14:37:42 +0000",
@@ -352,17 +363,6 @@
       "published": "Mon, 07 Dec 2026 11:08:10 +0000",
       "summary": "Rexford Industrial Realty has seen its share price decline over several time frames, which puts fresh focus on what investors are really paying for in terms of future cash flows. With the stock now trading at US$36.78, the key issue is whether that tag lines up with the cash the business is expected\u2026",
       "is_signal": false
-    },
-    {
-      "ticker": "REXR",
-      "company": "Rexford Industrial",
-      "source": "REXR",
-      "category": "reit",
-      "title": "A $1,200,000 Portfolio in AT&T, Rexford Industrial Realty and Kimberly-Clark Pays $56,963 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-      "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-att-rexford-industrial-realty-and-kimberly-clark-pays-57314-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261206-cqc6m32r&.tsrc=rss",
-      "published": "Sun, 06 Dec 2026 12:50:29 +0000",
-      "summary": "Key TakeawaysA $1,200,000 portfolio split evenly across AT&amp;T, Rexford Industrial Realty and Kimberly-Clark pays $56,963 a year in dividends, about $4,750 a month. AT&amp;T\u2019s dividend is the best covered, at 44% of free cash flow over the last twelve months, but the company plans to keep it at $1\u2026",
-      "is_signal": true
     },
     {
       "ticker": "STAG",
@@ -941,6 +941,28 @@
       "company": null,
       "source": "The Loadstar",
       "category": "sector",
+      "title": "NYK Line: new CEO named",
+      "link": "https://theloadstar.com/nyk-line-new-ceo-named/",
+      "published": "Fri, 25 Dec 2026 08:55:00 +0000",
+      "summary": "<p>Takuji Banno takes over as president and CEO of Japan&#8217;s NYK Line from 1 April 2027.<br />\nOther changes disclosed here y&#8217;day were announced:<br />\n&#8220;To further promote the NYK Group&#8217;s sustainable growth and enhance its corporate value through the steady execution of the nex\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "The Loadstar",
+      "category": "sector",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+      "published": "Fri, 25 Dec 2026 08:20:37 +0000",
+      "summary": "<p>The Scan Global team writes:<br />\n&#8220;As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic expectations.<br />\n&#8220;C\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "The Loadstar",
+      "category": "sector",
       "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
       "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
       "published": "Thu, 24 Dec 2026 10:00:06 +0000",
@@ -968,28 +990,6 @@
       "published": "Thu, 24 Dec 2026 09:30:02 +0000",
       "summary": "<p>As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then.<br />\nBut, as is also traditional this time of year, we\u2019ve condensed 2026\u2019s year of supply chain news into 12 quick quiz questions to test you on the goings on\u2026",
       "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "The Loadstar",
-      "category": "sector",
-      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
-      "link": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
-      "published": "Thu, 24 Dec 2026 09:00:50 +0000",
-      "summary": "<p>In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight all kinds (FAK) rate of $7,800 per 40ft on shipments to North Europe. Maersk, meanwhile, had just cancelled a planned peak season surcharge (PSS) on \u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "The Loadstar",
-      "category": "sector",
-      "title": "Asian port congestion restricts capacity released by Suez transit returns",
-      "link": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
-      "published": "Wed, 23 Dec 2026 13:18:44 +0000",
-      "summary": "<p>Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal.<br />\nHaving started 2026 with uncertainty as to when we would see a f\u2026",
-      "is_signal": false
     },
     {
       "ticker": null,
@@ -1049,46 +1049,13 @@
     {
       "ticker": null,
       "company": null,
-      "source": "Biztoc.com",
+      "source": "Pypi.org",
       "category": "broad",
-      "title": "GPRO, ANT, CRWV, CRML, AVGO: 5 Trending Stocks Today",
-      "link": "https://biztoc.com/x/5b7037146005c5a7",
-      "published": "2026-12-24T01:36:47Z",
-      "summary": "The Dow Jones Industrial Average rose 0.65% to 50,106.46, while the S&P 500 gained 0.82% to 7,378.44",
+      "title": "kdx-core 0.23.0",
+      "link": "https://pypi.org/project/kdx-core/0.23.0/",
+      "published": "2026-12-25T00:16:55Z",
+      "summary": "Industrial-grade, headless microkernel chassis that seeds every kdx project.",
       "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Livemint",
-      "category": "broad",
-      "title": "Mint Quick Edit | How a West Bengal town could symbolize the state's industrial resurgence",
-      "link": "https://www.livemint.com/opinion/online-views/mint-quick-edit-how-a-west-bengal-town-could-symbolize-the-states-industrial-resurgence-11798040671815.html",
-      "published": "2026-12-24T01:30:03Z",
-      "summary": "Singur was once synonymous with West Bengal's unwelcoming industrial climate, but that might be about to change\u2014and it could have positive effects beyond the state too.",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "BusinessLine",
-      "category": "broad",
-      "title": "Stocks to watch, Dec 24: NHPC, Horizon Industrial,\u00a0Nephrocare,\u00a0Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max",
-      "link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece",
-      "published": "2026-12-24T01:28:35Z",
-      "summary": "A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.",
-      "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Digitimes",
-      "category": "broad",
-      "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma",
-      "link": "https://www.digitimes.com/news/a20261223VL213/spacex-infrastructure-launch-capacity-industrial.html",
-      "published": "2026-12-24T01:19:22Z",
-      "summary": "Despite the accelerating technological progress witnessed across the aerospace industry, the industrial capacity required to transport increasingly sophisticated technological systems into orbit remains one of the most critical challenges facing the commercia\u2026",
-      "is_signal": true
     }
   ],
   "weekly_report": null,
