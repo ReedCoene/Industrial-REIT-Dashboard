@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T02:01:23.166338+00:00",
+  "last_updated": "2026-12-30T02:05:54.748219+00:00",
   "market_date": "December 30, 2026",
   "stocks": {
     "PLD": {
@@ -369,6 +369,17 @@
       "company": "STAG Industrial",
       "source": "STAG",
       "category": "reit",
+      "title": "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/a-600000-portfolio-in-stag-industrial-first-american-financial-and-u-s-bancorp-pays-24940-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-39jm259g&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 20:34:34 +0000",
+      "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, First American Financial and U. S.",
+      "is_signal": true
+    },
+    {
+      "ticker": "STAG",
+      "company": "STAG Industrial",
+      "source": "STAG",
+      "category": "reit",
       "title": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here\u2019s What Happens if One Cuts",
       "link": "https://www.tikr.com/blog/a-400000-portfolio-in-pepsico-franklin-templeton-and-stag-industrial-yields-4-3-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-5hg3v9vw&.tsrc=rss",
       "published": "Thu, 24 Dec 2026 20:50:54 +0000",
@@ -396,17 +407,6 @@
       "published": "Wed, 23 Dec 2026 12:41:00 +0000",
       "summary": "Three REITs pair recurring rental income with dividend coverage and balance-sheet flexibility as investors weigh 2027 rate risks.",
       "is_signal": true
-    },
-    {
-      "ticker": "STAG",
-      "company": "STAG Industrial",
-      "source": "STAG",
-      "category": "reit",
-      "title": "STAG Industrial (STAG) Stock May Be 27% Below Fair Value On Rental Cash Flow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stag-industrial-stag-stock-may-032308875.html?.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 03:23:08 +0000",
-      "summary": "STAG Industrial has delivered a modest 5.9% gain over the past three years, which leaves investors asking whether the current US$36.53 share price is backed by the cash the business is expected to generate. With a Discounted Cash Flow (DCF) intrinsic value estimate available, the focus turns squarel\u2026",
-      "is_signal": false
     },
     {
       "ticker": "LXP",
@@ -688,10 +688,10 @@
       "company": "Modiv Industrial",
       "source": "MDV",
       "category": "reit",
-      "title": "Modiv Industrial Stockholders Approve Merger with Global Net Lease",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/modiv-industrial-stockholders-approve-merger-225200279.html?.tsrc=rss",
-      "published": "Mon, 10 Aug 2026 22:52:00 +0000",
-      "summary": "DENVER, August 10, 2026--Modiv Industrial, Inc. (\"Modiv Industrial,\" \"Modiv\" or the \"Company\") (NYSE:MDV) announced today that Modiv's common stockholders have approved the previously announced acquisition of Modiv Industrial by Global Net Lease, Inc. (NYSE:GNL) (the \"Transaction\") at the special me\u2026",
+      "title": "Modiv Industrial Stockholders Approve Merger With GNL Motion Merger Sub",
+      "link": "https://www.marketbeat.com/instant-alerts/modiv-industrial-stockholders-approve-merger-with-gnl-motion-merger-sub-2026-08-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Tue, 11 Aug 2026 10:02:44 +0000",
+      "summary": "Stockholders of Modiv Industrial (NYSE:MDV) approved the company\u2019s proposed merger with GNL Motion Merger Sub, LLC, along with related merger compensation and adjournment proposals, at a special meeting of stockholders. Chief Executive Officer and President Aaron Halfacre chaired the virtual meetin",
       "is_signal": true
     },
     {
@@ -699,10 +699,10 @@
       "company": "Modiv Industrial",
       "source": "MDV",
       "category": "reit",
-      "title": "Modiv Industrial Stockholders Approve Merger With GNL Motion Merger Sub",
-      "link": "https://www.marketbeat.com/instant-alerts/modiv-industrial-stockholders-approve-merger-with-gnl-motion-merger-sub-2026-08-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Tue, 11 Aug 2026 10:02:44 +0000",
-      "summary": "Stockholders of Modiv Industrial (NYSE:MDV) approved the company\u2019s proposed merger with GNL Motion Merger Sub, LLC, along with related merger compensation and adjournment proposals, at a special meeting of stockholders. Chief Executive Officer and President Aaron Halfacre chaired the virtual meetin",
+      "title": "Modiv Industrial Stockholders Approve Merger with Global Net Lease",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/modiv-industrial-stockholders-approve-merger-225200279.html?.tsrc=rss",
+      "published": "Mon, 10 Aug 2026 22:52:00 +0000",
+      "summary": "DENVER, August 10, 2026--Modiv Industrial, Inc. (\"Modiv Industrial,\" \"Modiv\" or the \"Company\") (NYSE:MDV) announced today that Modiv's common stockholders have approved the previously announced acquisition of Modiv Industrial by Global Net Lease, Inc. (NYSE:GNL) (the \"Transaction\") at the special me\u2026",
       "is_signal": true
     },
     {
