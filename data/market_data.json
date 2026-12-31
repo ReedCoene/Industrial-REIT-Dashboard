@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T01:49:11.064659+00:00",
+  "last_updated": "2026-12-31T01:52:30.944119+00:00",
   "market_date": "December 31, 2026",
   "stocks": {
     "PLD": {
@@ -380,6 +380,17 @@
       "company": "STAG Industrial",
       "source": "STAG",
       "category": "reit",
+      "title": "A $600,000 Portfolio in STAG Industrial, First American Financial and U.S. Bancorp Pays $24,382 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/a-600000-portfolio-in-stag-industrial-first-american-financial-and-u-s-bancorp-pays-24940-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261225-39jm259g&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 20:34:34 +0000",
+      "summary": "Key TakeawaysA hypothetical $600,000 portfolio split evenly across STAG Industrial, First American Financial and U. S.",
+      "is_signal": true
+    },
+    {
+      "ticker": "STAG",
+      "company": "STAG Industrial",
+      "source": "STAG",
+      "category": "reit",
       "title": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here\u2019s What Happens if One Cuts",
       "link": "https://www.tikr.com/blog/a-400000-portfolio-in-pepsico-franklin-templeton-and-stag-industrial-yields-4-3-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261224-5hg3v9vw&.tsrc=rss",
       "published": "Thu, 24 Dec 2026 20:50:54 +0000",
@@ -395,17 +406,6 @@
       "link": "https://www.tikr.com/blog/a-72-year-old-with-350000-in-franklin-templeton-stag-industrial-and-first-american-financial-collects-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261223-gh244cf9&.tsrc=rss",
       "published": "Wed, 23 Dec 2026 16:51:23 +0000",
       "summary": "Key TakeawaysA hypothetical $350,000 portfolio split evenly across Franklin Templeton, STAG Industrial and First American Financial pays about $14,700 a year in dividends at today\u2019s prices. First American Financial\u2019s dividend is the best covered, at 36% of normalized EPS in fiscal 2025, below its 40\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "STAG",
-      "company": "STAG Industrial",
-      "source": "STAG",
-      "category": "reit",
-      "title": "Best REIT Stocks for 2027: 3 Dividend Payers to Check for Rate Risks",
-      "link": "https://finance.yahoo.com/real-estate/articles/best-reit-stocks-2027-3-124100130.html?.tsrc=rss",
-      "published": "Wed, 23 Dec 2026 12:41:00 +0000",
-      "summary": "Three REITs pair recurring rental income with dividend coverage and balance-sheet flexibility as investors weigh 2027 rate risks.",
       "is_signal": true
     },
     {
